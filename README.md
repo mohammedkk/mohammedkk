@@ -6,6 +6,8 @@ Lecturer and researcher · Department of Electrical Engineering, College of Engi
 <p align="center">
   <a href="https://mohammedkk.github.io"><img src="https://img.shields.io/badge/Website-mohammedkk.github.io-1f6feb?style=flat-square&logo=githubpages&logoColor=white" alt="Website"></a>
   <a href="https://orcid.org/0000-0002-7839-982X"><img src="https://img.shields.io/badge/ORCID-0000--0002--7839--982X-A6CE39?style=flat-square&logo=orcid&logoColor=white" alt="ORCID"></a>
+  <a href="https://www.linkedin.com/in/mohammed-hamzah-khudhur"><img src="https://img.shields.io/badge/LinkedIn-Mohammed%20Hamzah%20Khudhur-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.researchgate.net/profile/Mohammed-Al-Huseiny"><img src="https://img.shields.io/badge/ResearchGate-Mohammed%20Khudhur-00CCBB?style=flat-square&logo=researchgate&logoColor=white" alt="ResearchGate"></a>
   <a href="https://www.youtube.com/@electricallab4472"><img src="https://img.shields.io/badge/YouTube-Electrical%20Lab-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube"></a>
   <a href="https://www.kaggle.com/mohammadhkhudhur"><img src="https://img.shields.io/badge/Kaggle-mohammadhkhudhur-20BEFF?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle"></a>
 </p>
